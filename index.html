@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>👻 Continue Page</title>
+  <style>
+    body {
+      background: linear-gradient(135deg, #00C853, #B2FF59);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+      text-align: center;
+      color: white;
+    }
+    .ghost {
+      font-size: 64px;
+      animation: float 2s ease-in-out infinite;
+    }
+    @keyframes float {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+      100% { transform: translateY(0); }
+    }
+    .button {
+      background-color: white;
+      color: #00C853;
+      font-size: 20px;
+      font-weight: bold;
+      padding: 15px 35px;
+      border: none;
+      border-radius: 12px;
+      margin-top: 25px;
+      cursor: pointer;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+      transition: transform 0.3s ease;
+    }
+    .button:hover {
+      transform: scale(1.05);
+    }
+    .note {
+      margin-top: 20px;
+      font-size: 14px;
+      opacity: 0.85;
+    }
+  </style>
+</head>
+<body>
+  <div class="ghost">👻</div>
+  <h1>Browser Block Alert ⚠️</h1>
+  <p>Some apps may block direct links.<br>Tap below to continue your journey 🔗</p>
+
+  <a href="https://smartsecuredlink.com/s?a=270379&sm=50468&co=332044&mt=16&s1=user2" target="_blank">
+    <button class="button">👉 Tap Here to Continue</button>
+  </a>
+
+  <p class="note">💡 If it doesn’t open, use the 3 dots ⋮ and choose “Open in browser”.</p>
+</body>
+</html>
